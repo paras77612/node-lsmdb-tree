@@ -1,0 +1,6 @@
+{
+  "name": "node-lsmdb-tree",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/lsm.js"
+}
